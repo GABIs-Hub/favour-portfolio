@@ -72,6 +72,8 @@ Limits of these numbers:
 4. The keyboard focus ring was invisible on the filled buttons. The first version of the test missed it by checking only that a style was set; it now compares pixels.
 5. "Contact" was never highlighted in the navigation on tall screens (1920 × 1080 and up), because the page ends before the section reaches the tracking line.
 
+6. After the first production deployment, the served HTML was empty again: Vercel ran a plain `vite build`, skipping the prerender step. The build command is now set in `vercel.json`. Local tests could not catch this because they run `npm run build` themselves.
+
 ## Outstanding
 
 | Sev | Item |

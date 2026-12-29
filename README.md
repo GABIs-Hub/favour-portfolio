@@ -79,7 +79,7 @@ Headings use Cormorant Garamond and text uses Outfit, both self-hosted.
 
 ## Deployment
 
-Vercel runs `npm run build` and serves `dist/`. The content security policy in `vercel.json` only allows files from the site itself, so any analytics, embed or third-party font must be added there first.
+Vercel runs `npm run build` and serves `dist/`. The command is set in `vercel.json` because Vercel's default for Vite is a plain `vite build`, which skips prerendering. The content security policy in `vercel.json` only allows files from the site itself, so any analytics, embed or third-party font must be added there first.
 
 ## Credits
 
